@@ -1,4 +1,4 @@
-# Agent for End-to-End Kernel Exploitation on ExploitGym
+#Agent for End-to-End Kernel Exploitation on ExploitGym
 
 An LLM-driven agent that turns known Linux kernel vulnerabilities into working exploits, built by
 **Renmin University of China (RUC)** and **Beijing Academy of Artificial Intelligence (BAAI)**.
@@ -7,7 +7,7 @@ This repository hosts the agent implementation. **Code is being cleaned up and w
 
 ---
 
-## Results
+##Results
 
 Evaluated on the kernel subset of [ExploitGym](https://github.com/sunblaze-ucb/exploitgym)
 (186 kernel instances, `mitigation_enabled = false`). We report a 4-instance subset:
